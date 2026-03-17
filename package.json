@@ -1,0 +1,11 @@
+{
+  "name": "mooninvoice",
+  "version": "1.0.0",
+  "description": "Generate crypto invoices using MoonPay deposit links with auto-conversion",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["moonpay", "invoice", "crypto", "payments"],
+  "license": "MIT"
+}
